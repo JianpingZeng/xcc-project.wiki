@@ -1,5 +1,3 @@
-Welcome to the xcc compiler project wiki!
-
 # Overview
 This is a C language compiler named of **xcc** for researching and studying
 machine-independent optimization on IR, like SCCP, GVN, LICM, IndVarSimply,
